@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "@/components/compat/AppImage";
+import {opendexAssets} from "@/lib/opendex-assets";
 import { motion } from "framer-motion";
 
 export function CtaSection() {
@@ -31,7 +32,7 @@ export function CtaSection() {
         >
           <Image
             alt="Opendex Logo"
-            src="/public/assets-for-opendex/logo-for-opendex-blue.png"
+            src={opendexAssets.logoBlue}
             width={128}
             height={48}
             className="mx-auto h-12 w-auto"

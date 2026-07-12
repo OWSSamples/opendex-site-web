@@ -4,6 +4,7 @@
 import { useState, useEffect } from 'react';
 import Link from '@/components/compat/AppLink';
 import Image from '@/components/compat/AppImage';
+import { opendexAssets } from '@/lib/opendex-assets';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 
@@ -58,7 +59,7 @@ export function JoinUsSection() {
                 >
                   <div className="flex-shrink-0">
                     <Image
-                      src="/public/assets-for-opendex/logo-for-opendex-blue.png"
+                      src={opendexAssets.logoBlue}
                       alt="Opendex Logo"
                       width={40}
                       height={40}

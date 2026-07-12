@@ -1,5 +1,6 @@
 import Image from "@/components/compat/AppImage";
 import Link from "@/components/compat/AppLink";
+import {opendexAssets} from "@/lib/opendex-assets";
 import {Card, CardContent} from "@/components/ui/card";
 import {Tabs, TabsContent, TabsList, TabsTrigger} from "@/components/ui/tabs";
 import {ArrowRight, ArrowUpRight, Blocks, BookOpenText, FlaskConical, Route, ShieldCheck} from "lucide-react";
@@ -102,7 +103,7 @@ export default function HomePage() {
     <main className="opx-corporate-page bg-white text-[#151515] [font-family:var(--font-ft-kunst)]">
       <section id="about" className="relative min-h-[620px] overflow-hidden bg-[#090909] text-white">
         <Image
-          src="/public/assets-for-opendex/identity-workspace-collaboration.webp"
+          src={opendexAssets.workspaceCollaboration}
           alt="A multidisciplinary team reviewing a connected technology architecture"
           fill
           priority
@@ -213,7 +214,7 @@ export default function HomePage() {
                   Decisions, implementation and operational context remain connected instead of becoming separate deliverables.
                 </p>
               </div>
-              <Image src="/public/assets-for-opendex/lgoo-opendex-white.svg" alt="" width={78} height={78} className="h-[64px] w-[64px] opacity-90" />
+              <Image src={opendexAssets.logoWhite} alt="" width={78} height={78} className="h-[64px] w-[64px] opacity-90" />
             </div>
           </Reveal>
 
@@ -270,7 +271,7 @@ export default function HomePage() {
           </Reveal>
           <Reveal className="relative min-h-[430px] overflow-hidden border border-[#d0d0d0] sm:min-h-[540px]" delay={0.06}>
             <Image
-              src="/public/assets-for-opendex/identity-architecture-review.webp"
+              src={opendexAssets.architectureReview}
               alt="A technology architecture being reviewed before implementation"
               fill
               className="object-cover object-center"

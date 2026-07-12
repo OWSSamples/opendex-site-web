@@ -1,4 +1,6 @@
+import Image from "@/components/compat/AppImage";
 import Link from "@/components/compat/AppLink";
+import {opendexAssets} from "@/lib/opendex-assets";
 
 const primarySections = [
   {
@@ -111,7 +113,13 @@ export function Footer() {
       <div className="mx-auto grid w-full max-w-[1290px] gap-12 px-6 pb-[34px] pt-7 sm:px-8 lg:min-h-[592px] lg:grid-cols-[242px_1fr] lg:gap-[68px] lg:px-0">
         <div>
           <Link href="/#about" className="inline-flex focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-            <span className="text-[15px] font-semibold uppercase leading-none tracking-[0.17em] text-white">OPENDEX</span>
+            <Image
+              src={opendexAssets.logoBlue}
+              alt="Opendex"
+              width={128}
+              height={32}
+              className="h-8 w-8"
+            />
           </Link>
         </div>
 

@@ -13,13 +13,17 @@ export default defineConfig({
     mainEntryName: "main",
   },
   server: {
-    publicDir: ["public/assets-for-opendex"],
+    publicDir: false,
     ssr: false,
     routes: {
       main: {
         route: "/",
       },
     },
+  },
+  html: {
+    favicon: "./public/assets-for-opendex/favicon.ico",
+    title: "Opendex",
   },
   performance: {
     buildCache: false,

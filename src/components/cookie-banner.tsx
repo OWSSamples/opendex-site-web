@@ -7,6 +7,7 @@ import { useIsMobile } from '@/hooks/use-mobile';
 import Link from '@/components/compat/AppLink';
 import Image from '@/components/compat/AppImage';
 import { cn } from '@/lib/utils';
+import { opendexAssets } from '@/lib/opendex-assets';
 
 
 const COOKIE_CONSENT_KEY = 'cookie_consent_opendex';
@@ -62,7 +63,7 @@ export function CookieBanner() {
           <div className="flex flex-col items-center text-center space-y-4">
             <div className="flex items-center space-x-3 mb-2">
               <Image 
-                src="/public/assets-for-opendex/logo-for-opendex-blue.png" 
+                src={opendexAssets.logoBlue}
                 alt="Opendex Logo" 
                 width={32} 
                 height={32}
@@ -110,7 +111,7 @@ export function CookieBanner() {
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
                <Image 
-                src="/public/assets-for-opendex/logo-for-opendex-blue.png" 
+                src={opendexAssets.logoBlue}
                 alt="Opendex Logo" 
                 width={40} 
                 height={40}

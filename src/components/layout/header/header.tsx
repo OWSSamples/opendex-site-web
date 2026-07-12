@@ -1,6 +1,8 @@
 import {CloseButton, Popover, PopoverButton, PopoverGroup, PopoverPanel} from "@headlessui/react";
 import Image from "@/components/compat/AppImage";
 import Link from "@/components/compat/AppLink";
+import {headerNavigationItems, languageItems, megaMenuColumns} from "./header-navigation";
+import {opendexAssets} from "@/lib/opendex-assets";
 import {ArrowRight, ChevronDown, Globe2} from "lucide-react";
 import type {PointerEvent} from "react";
 
@@ -12,143 +14,6 @@ function updateGlassHighlight(event: PointerEvent<HTMLDivElement>) {
   panel.style.setProperty("--glass-y", `${event.clientY - bounds.top}px`);
 }
 
-const megaMenuColumns = [
-  {
-    title: "Company",
-    items: [
-      {label: "Opendex", description: "Corporate identity and direction", href: "/#about"},
-      {label: "Our point of view", description: "How we approach useful technology", href: "/#about"},
-      {label: "Opendex and OWS", description: "Identity, research and operational work", href: "/#about"},
-      {label: "Our practice", description: "How our work is structured", href: "/#about"},
-      {label: "Corporate direction", description: "The principles guiding our work", href: "/#about"},
-      {label: "Where we help", description: "Contexts where our work can contribute", href: "/#where-we-help"},
-      {label: "Looking ahead", description: "The work we are preparing next", href: "/#looking-ahead"},
-    ],
-  },
-  {
-    title: "Research",
-    items: [
-      {label: "Applied research", description: "Technology explored in real conditions", href: "/#what-we-do"},
-      {label: "Open knowledge", description: "Findings prepared for wider use", href: "/#what-we-do"},
-      {label: "Shared methods", description: "Decisions and methods made reusable", href: "/#what-we-do"},
-      {label: "Technology research", description: "Technical possibilities under study", href: "/#what-we-do"},
-      {label: "Public interest", description: "Research connected to shared needs", href: "/#what-we-do"},
-      {label: "Research notes", description: "Context preserved alongside findings", href: "/#what-we-do"},
-      {label: "Emerging technology", description: "New capabilities assessed with purpose", href: "/#what-we-do"},
-    ],
-  },
-  {
-    title: "Foundations",
-    items: [
-      {label: "Digital foundations", description: "Durable systems and documentation", href: "/#technology"},
-      {label: "Open foundations", description: "Technology designed for extension", href: "/#technology"},
-      {label: "Research outputs", description: "Knowledge connected to implementation", href: "/#technology"},
-      {label: "Shared technology", description: "Foundations others can build upon", href: "/#technology"},
-      {label: "Documentation", description: "Context preserved with the work", href: "/#technology"},
-    ],
-  },
-  {
-    title: "Deployment",
-    items: [
-      {label: "Deployment pathways", description: "Clear routes from research into use", href: "/#where-we-help"},
-      {label: "Technology decisions", description: "Context for adoption and implementation", href: "/#where-we-help"},
-      {label: "Connected work", description: "Continuity across teams and systems", href: "/#where-we-help"},
-      {label: "Practical deployment", description: "Work prepared for real environments", href: "/#where-we-help"},
-      {label: "Operational continuity", description: "Technology designed to remain useful", href: "/#where-we-help"},
-      {label: "Deployment readiness", description: "Foundations prepared before release", href: "/#where-we-help"},
-      {label: "Knowledge continuity", description: "Context retained beyond delivery", href: "/#where-we-help"},
-    ],
-  },
-  {
-    title: "Technology",
-    items: [
-      {label: "Open source work", description: "Software for inspection and reuse", href: "/#technology"},
-      {label: "Technology outputs", description: "Practical results from our research", href: "/#technology"},
-      {label: "Responsible technology", description: "Useful systems built with context", href: "/#technology"},
-      {label: "Useful technology", description: "Technical work grounded in purpose", href: "/#technology"},
-      {label: "Digital systems", description: "Foundations for long-term work", href: "/#technology"},
-    ],
-  },
-  {
-    title: "Looking ahead",
-    items: [
-      {label: "What we are exploring", description: "Questions and possibilities under study", href: "/#looking-ahead"},
-      {label: "Future programmes", description: "Long-term work moving toward use", href: "/#looking-ahead"},
-      {label: "Partnerships", description: "Shared pathways for future deployment", href: "/#looking-ahead"},
-      {label: "What we are developing", description: "Technology advancing through practice", href: "/#looking-ahead"},
-      {label: "What we will deploy", description: "Work being prepared for wider use", href: "/#looking-ahead"},
-      {label: "Long-term programmes", description: "Work designed to evolve over time", href: "/#looking-ahead"},
-      {label: "Open collaboration", description: "Future work strengthened by participation", href: "/#looking-ahead"},
-    ],
-  },
-];
-
-const navItems = [
-  {
-    label: "About",
-    columnIndexes: [0, 5],
-    panelWidthClass: "max-w-[700px]",
-    gridClass: "sm:grid-cols-2",
-    cta: {label: "About Opendex", href: "/#about"},
-    footerLinks: [
-      {label: "Our practice", href: "/#about"},
-      {label: "Corporate direction", href: "/#about"},
-      {label: "Looking ahead", href: "/#looking-ahead"},
-    ],
-  },
-  {
-    label: "What we do",
-    columnIndexes: [1, 2, 4],
-    panelWidthClass: "max-w-[1000px]",
-    gridClass: "sm:grid-cols-2 xl:grid-cols-3",
-    cta: {label: "Explore our work", href: "/#what-we-do"},
-    footerLinks: [
-      {label: "Applied research", href: "/#what-we-do"},
-      {label: "Open foundations", href: "/#technology"},
-      {label: "Technology outputs", href: "/#technology"},
-    ],
-  },
-  {
-    label: "Where we help",
-    columnIndexes: [3],
-    panelWidthClass: "max-w-[460px]",
-    gridClass: "grid-cols-1",
-    cta: {label: "See where we help", href: "/#where-we-help"},
-    footerLinks: [
-      {label: "Technology decisions", href: "/#where-we-help"},
-      {label: "Deployment readiness", href: "/#where-we-help"},
-    ],
-  },
-  {
-    label: "Technology",
-    columnIndexes: [2, 4],
-    panelWidthClass: "max-w-[700px]",
-    gridClass: "sm:grid-cols-2",
-    cta: {label: "Explore technology", href: "/#technology"},
-    footerLinks: [
-      {label: "Digital foundations", href: "/#technology"},
-      {label: "Open source work", href: "/#technology"},
-      {label: "Documentation", href: "/#technology"},
-    ],
-  },
-  {
-    label: "Future",
-    columnIndexes: [5],
-    panelWidthClass: "max-w-[460px]",
-    gridClass: "grid-cols-1",
-    cta: {label: "See what comes next", href: "/#looking-ahead"},
-    footerLinks: [
-      {label: "Future programmes", href: "/#looking-ahead"},
-      {label: "Open collaboration", href: "/#looking-ahead"},
-    ],
-  },
-];
-
-const languageItems = [
-  {label: "English", href: "/en"},
-  {label: "Español", href: "/es"},
-];
-
 export function Header() {
   return (
     <header className="sticky left-0 right-0 top-0 z-50 border-t-2 border-[#0d5f91] bg-[#111111] text-white">
@@ -157,7 +22,7 @@ export function Header() {
           <div className="flex min-w-0 items-center gap-7">
             <span className="truncate">Open technology, applied research and digital foundations.</span>
             <Link
-              href="/#what-we-do"
+              href="/research/applied-research"
               className="group/announcement-link inline-flex shrink-0 items-center gap-1.5 border-b border-white/45 pb-px text-white transition-colors duration-200 hover:border-[#84c3ff] hover:text-[#b9dcff] focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-[#84c3ff]"
             >
               <span>Learn more</span>
@@ -166,7 +31,7 @@ export function Header() {
           </div>
 
           <div className="ml-8 flex shrink-0 items-center gap-7">
-            <Link href="/#technology" className="transition-colors hover:text-white/75">
+            <Link href="/technology/technology-outputs" className="transition-colors hover:text-white/75">
               Our work
             </Link>
             <div className="group relative">
@@ -204,7 +69,7 @@ export function Header() {
         <div className="mx-auto flex h-[52px] max-w-[1054px] items-center justify-between gap-8">
           <Link href="/" className="inline-flex shrink-0 items-center gap-2" aria-label="Opendex home">
             <Image
-              src="/public/assets-for-opendex/lgoo-opendex-white.svg"
+              src={opendexAssets.logoWhite}
               alt=""
               width={26}
               height={26}
@@ -214,7 +79,7 @@ export function Header() {
           </Link>
 
           <PopoverGroup as="nav" className="flex min-w-0 flex-1 items-center justify-center gap-[29px]">
-            {navItems.map((item) => (
+            {headerNavigationItems.map((item) => (
               <Popover key={item.label} className="relative">
                 <PopoverButton className="group inline-flex shrink-0 items-center gap-1 text-[13px] font-semibold text-white transition-colors hover:text-white/75 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-4 focus-visible:ring-offset-[#161515]">
                   {item.label}
@@ -244,13 +109,13 @@ export function Header() {
                   />
 
                   <div className={`relative z-10 m-2 grid min-h-0 flex-1 overflow-hidden rounded-[16px] border border-[rgba(255,255,255,0.14)] bg-[rgba(22,21,21,0.84)] shadow-[inset_0_1px_0_rgba(255,255,255,0.10),inset_0_-1px_0_rgba(0,0,0,0.25)] ${item.gridClass}`}>
-                    {megaMenuColumns.filter((_, columnIndex) => item.columnIndexes.includes(columnIndex)).map((column) => (
+                    {megaMenuColumns.filter((column) => item.sectionKeys.includes(column.key)).map((column) => (
                       <section key={column.title} className="border-b border-[rgba(255,255,255,0.08)] px-6 pb-6 pt-[14px] sm:border-r xl:border-b-0 last:border-r-0">
                         <div className="text-[14px] font-normal leading-[18px] text-[#9a9390]">{column.title}</div>
-                        <div className="mt-[20px] space-y-6">
-                          {column.items.slice(0, 5).map((entry) => (
+                        <div className={column.items.length > 5 ? "mt-[20px] space-y-[17px]" : "mt-[20px] space-y-6"}>
+                          {column.items.map((entry) => (
                             <CloseButton
-                              key={entry.label}
+                              key={entry.href}
                               as="a"
                               href={entry.href}
                               className="group/link block rounded-[3px] focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-white/70"
@@ -296,13 +161,13 @@ export function Header() {
 
           <div className="flex shrink-0 items-center gap-3">
             <Link
-              href="/#about"
+              href="/about/opendex"
               className="button-orb-fill inline-flex h-8 items-center rounded-[4px] border border-white/60 px-5 text-[13px] font-semibold text-white transition-colors duration-300 hover:text-[#111111] focus-visible:text-[#111111]"
             >
               About Opendex
             </Link>
             <Link
-              href="/#technology"
+              href="/technology/technology-outputs"
               className="button-orb-fill inline-flex h-8 items-center rounded-[4px] bg-white px-5 text-[13px] font-semibold text-[#111111] shadow-[inset_0_-10px_20px_rgba(0,0,0,0.08)] transition-colors duration-300 hover:text-white focus-visible:text-white [--button-orb-fill:#111111]"
             >
               Explore our work
