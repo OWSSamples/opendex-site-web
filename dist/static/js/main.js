@@ -7,7 +7,7 @@ __webpack_require__.r(__webpack_exports__);
     if(true) {
       (function() {
         var localsJsonString = undefined;
-        // 1783827826921
+        // 1783838360768
         var cssReload = (__webpack_require__("./node_modules/@rspack/core/dist/cssExtractHmr.js")/* .cssReload */.cssReload)(module.id, {});
         // only invalidate when locals change
         if (
@@ -4406,6 +4406,83 @@ Promise.resolve().then(() => { $ReactRefreshRuntime$.refresh(module.id, module.h
 
 
 },
+"./src/components/ui/tabs.tsx"(module, __webpack_exports__, __webpack_require__) {
+__webpack_require__.r(__webpack_exports__);
+__webpack_require__.d(__webpack_exports__, {
+  Tabs: () => (Tabs),
+  TabsContent: () => (TabsContent),
+  TabsList: () => (TabsList),
+  TabsTrigger: () => (TabsTrigger)
+});
+/* import */ var react_jsx_dev_runtime__rspack_import_0 = __webpack_require__("./node_modules/react/jsx-dev-runtime.js");
+/* import */ var react__rspack_import_1 = __webpack_require__("./node_modules/react/index.js");
+/* import */ var react__rspack_import_1_default = /*#__PURE__*/__webpack_require__.n(react__rspack_import_1);
+/* import */ var _radix_ui_react_tabs__rspack_import_3 = __webpack_require__("./node_modules/@radix-ui/react-tabs/dist/index.mjs");
+/* import */ var _lib_utils__rspack_import_2 = __webpack_require__("./src/lib/utils.ts");
+/* provided dependency */ var $ReactRefreshRuntime$ = __webpack_require__("./node_modules/@rspack/plugin-react-refresh/client/reactRefresh.js");
+"use client";
+
+
+
+
+const Tabs = _radix_ui_react_tabs__rspack_import_3.Root;
+const TabsList = /*#__PURE__*/ react__rspack_import_1.forwardRef(_c = (param, ref)=>{
+    let { className, ...props } = param;
+    return /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_radix_ui_react_tabs__rspack_import_3.List, {
+        ref: ref,
+        className: (0,_lib_utils__rspack_import_2.cn)("inline-flex h-10 items-center justify-center rounded-md bg-muted p-1 text-muted-foreground", className),
+        ...props
+    }, void 0, false, {
+        fileName: "/home/aguzman/Documentos/opendex-site/src/components/ui/tabs.tsx",
+        lineNumber: 14,
+        columnNumber: 3
+    }, undefined);
+});
+_c1 = TabsList;
+TabsList.displayName = _radix_ui_react_tabs__rspack_import_3.List.displayName;
+const TabsTrigger = /*#__PURE__*/ react__rspack_import_1.forwardRef(_c2 = (param, ref)=>{
+    let { className, ...props } = param;
+    return /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_radix_ui_react_tabs__rspack_import_3.Trigger, {
+        ref: ref,
+        className: (0,_lib_utils__rspack_import_2.cn)("inline-flex items-center justify-center whitespace-nowrap rounded-sm px-3 py-1.5 text-sm font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:bg-background data-[state=active]:text-foreground data-[state=active]:shadow-sm", className),
+        ...props
+    }, void 0, false, {
+        fileName: "/home/aguzman/Documentos/opendex-site/src/components/ui/tabs.tsx",
+        lineNumber: 29,
+        columnNumber: 3
+    }, undefined);
+});
+_c3 = TabsTrigger;
+TabsTrigger.displayName = _radix_ui_react_tabs__rspack_import_3.Trigger.displayName;
+const TabsContent = /*#__PURE__*/ react__rspack_import_1.forwardRef(_c4 = (param, ref)=>{
+    let { className, ...props } = param;
+    return /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_radix_ui_react_tabs__rspack_import_3.Content, {
+        ref: ref,
+        className: (0,_lib_utils__rspack_import_2.cn)("mt-2 ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2", className),
+        ...props
+    }, void 0, false, {
+        fileName: "/home/aguzman/Documentos/opendex-site/src/components/ui/tabs.tsx",
+        lineNumber: 44,
+        columnNumber: 3
+    }, undefined);
+});
+_c5 = TabsContent;
+TabsContent.displayName = _radix_ui_react_tabs__rspack_import_3.Content.displayName;
+
+var _c, _c1, _c2, _c3, _c4, _c5;
+$RefreshReg$(_c, "TabsList$React.forwardRef");
+$RefreshReg$(_c1, "TabsList");
+$RefreshReg$(_c2, "TabsTrigger$React.forwardRef");
+$RefreshReg$(_c3, "TabsTrigger");
+$RefreshReg$(_c4, "TabsContent$React.forwardRef");
+$RefreshReg$(_c5, "TabsContent");
+
+function $RefreshSig$() { return $ReactRefreshRuntime$.createSignatureFunctionForTransform() }
+function $RefreshReg$(type, id) { $ReactRefreshRuntime$.register(type, module.id + "_" + id) }
+Promise.resolve().then(() => { $ReactRefreshRuntime$.refresh(module.id, module.hot) });
+
+
+},
 "./src/components/ui/toast.tsx"(module, __webpack_exports__, __webpack_require__) {
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -4898,6 +4975,69 @@ Promise.resolve().then(() => { $ReactRefreshRuntime$.refresh(module.id, module.h
 
 
 },
+"./src/pages/home/HomeMotion.tsx"(module, __webpack_exports__, __webpack_require__) {
+__webpack_require__.r(__webpack_exports__);
+__webpack_require__.d(__webpack_exports__, {
+  Reveal: () => (Reveal)
+});
+/* import */ var react_jsx_dev_runtime__rspack_import_0 = __webpack_require__("./node_modules/react/jsx-dev-runtime.js");
+/* import */ var motion_react__rspack_import_1 = __webpack_require__("./node_modules/motion/node_modules/framer-motion/dist/es/utils/reduced-motion/use-reduced-motion.mjs");
+/* import */ var motion_react__rspack_import_2 = __webpack_require__("./node_modules/motion/node_modules/framer-motion/dist/es/render/components/motion/proxy.mjs");
+/* provided dependency */ var $ReactRefreshRuntime$ = __webpack_require__("./node_modules/@rspack/plugin-react-refresh/client/reactRefresh.js");
+
+var _s = $RefreshSig$();
+"use client";
+
+function Reveal(param) {
+    let { children, className, delay = 0 } = param;
+    _s();
+    const reduceMotion = (0,motion_react__rspack_import_1.useReducedMotion)();
+    return /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(motion_react__rspack_import_2.motion.div, {
+        className: className,
+        initial: reduceMotion ? false : {
+            opacity: 0,
+            y: 32
+        },
+        whileInView: {
+            opacity: 1,
+            y: 0
+        },
+        viewport: {
+            once: true,
+            amount: 0.16
+        },
+        transition: {
+            duration: 0.72,
+            delay,
+            ease: [
+                0.16,
+                1,
+                0.3,
+                1
+            ]
+        },
+        children: children
+    }, void 0, false, {
+        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomeMotion.tsx",
+        lineNumber: 16,
+        columnNumber: 5
+    }, this);
+}
+_s(Reveal, "yAKkJs7CtWSNDV8HpmqLOOhKJtw=", false, function() {
+    return [
+        motion_react__rspack_import_1.useReducedMotion
+    ];
+});
+_c = Reveal;
+var _c;
+$RefreshReg$(_c, "Reveal");
+
+function $RefreshSig$() { return $ReactRefreshRuntime$.createSignatureFunctionForTransform() }
+function $RefreshReg$(type, id) { $ReactRefreshRuntime$.register(type, module.id + "_" + id) }
+Promise.resolve().then(() => { $ReactRefreshRuntime$.refresh(module.id, module.hot) });
+
+
+},
 "./src/pages/home/HomePage.tsx"(module, __webpack_exports__, __webpack_require__) {
 __webpack_require__.r(__webpack_exports__);
 __webpack_require__.d(__webpack_exports__, {
@@ -4906,824 +5046,1130 @@ __webpack_require__.d(__webpack_exports__, {
 /* import */ var react_jsx_dev_runtime__rspack_import_0 = __webpack_require__("./node_modules/react/jsx-dev-runtime.js");
 /* import */ var _components_compat_AppImage__rspack_import_1 = __webpack_require__("./src/components/compat/AppImage.tsx");
 /* import */ var _components_compat_AppLink__rspack_import_2 = __webpack_require__("./src/components/compat/AppLink.tsx");
-/* import */ var lucide_react__rspack_import_3 = __webpack_require__("./node_modules/lucide-react/dist/esm/icons/arrow-up-right.js");
-/* import */ var lucide_react__rspack_import_4 = __webpack_require__("./node_modules/lucide-react/dist/esm/icons/arrow-right.js");
+/* import */ var _components_ui_card__rspack_import_3 = __webpack_require__("./src/components/ui/card.tsx");
+/* import */ var _components_ui_tabs__rspack_import_4 = __webpack_require__("./src/components/ui/tabs.tsx");
+/* import */ var lucide_react__rspack_import_6 = __webpack_require__("./node_modules/lucide-react/dist/esm/icons/flask-conical.js");
+/* import */ var lucide_react__rspack_import_7 = __webpack_require__("./node_modules/lucide-react/dist/esm/icons/blocks.js");
+/* import */ var lucide_react__rspack_import_8 = __webpack_require__("./node_modules/lucide-react/dist/esm/icons/route.js");
+/* import */ var lucide_react__rspack_import_9 = __webpack_require__("./node_modules/lucide-react/dist/esm/icons/book-open-text.js");
+/* import */ var lucide_react__rspack_import_10 = __webpack_require__("./node_modules/lucide-react/dist/esm/icons/arrow-right.js");
+/* import */ var lucide_react__rspack_import_11 = __webpack_require__("./node_modules/lucide-react/dist/esm/icons/shield-check.js");
+/* import */ var lucide_react__rspack_import_12 = __webpack_require__("./node_modules/lucide-react/dist/esm/icons/arrow-up-right.js");
+/* import */ var _pages_home_HomeMotion__rspack_import_5 = __webpack_require__("./src/pages/home/HomeMotion.tsx");
 /* provided dependency */ var $ReactRefreshRuntime$ = __webpack_require__("./node_modules/@rspack/plugin-react-refresh/client/reactRefresh.js");
 
 
 
 
-const primaryButtonClass = "inline-flex h-11 items-center gap-2 rounded-[4px] bg-[#001391] px-5 text-[13px] font-semibold text-white transition-colors hover:bg-[#1326aa] active:translate-y-px focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#001391]";
-const outlineButtonClass = "inline-flex h-11 items-center gap-2 rounded-[4px] border border-[#001391]/35 px-5 text-[13px] font-semibold text-[#001391] transition-colors hover:border-[#001391] hover:bg-[#001391]/[0.05] active:translate-y-px focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#001391]";
-const practices = [
+
+
+
+const primaryAction = "group inline-flex h-10 items-center gap-3 whitespace-nowrap bg-[#001391] px-5 text-[13px] font-semibold text-white transition-colors hover:bg-[#1029b8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#001391]";
+const lightAction = "group inline-flex h-10 items-center gap-3 whitespace-nowrap border border-white/60 px-5 text-[13px] font-semibold text-white transition-colors hover:border-white hover:bg-white hover:text-[#111111] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
+const featuredUpdates = [
     {
-        title: "Research with purpose",
-        text: "We study emerging technology through the real conditions in which people, organisations and communities work.",
-        href: "#where-we-help"
+        label: "Corporate direction",
+        title: "A clearer path from applied research to responsible deployment.",
+        description: "How Opendex keeps technical reasoning connected from the first question through long-term operation.",
+        href: "#what-we-do"
     },
     {
-        title: "Build useful foundations",
-        text: "We turn promising ideas into open products, practical tools and digital systems that can be understood and extended.",
+        label: "Research note",
+        title: "Why operational context belongs inside the technology.",
+        description: "Architecture, safeguards and ownership are stronger when they are designed as one system.",
+        href: "#technology"
+    }
+];
+const latestUpdates = [
+    {
+        label: "Applied research",
+        title: "Assessing emerging technology against real operating conditions.",
+        href: "#what-we-do"
+    },
+    {
+        label: "Digital foundations",
+        title: "Keeping architecture, software and documentation aligned.",
         href: "#technology"
     },
     {
-        title: "Share what holds up",
-        text: "We document methods, decisions and technology so useful work can travel further than a single project.",
+        label: "Deployment",
+        title: "Preparing ownership and continuity before systems reach wider use.",
         href: "#looking-ahead"
     }
 ];
-const challenges = [
+const capabilities = [
     {
-        title: "Make decisions clearer",
-        text: "Technology moves quickly. We help teams understand what is worth adopting, adapting or leaving behind."
-    },
-    {
-        title: "Keep good work moving",
-        text: "Research and software create more value when their reasoning, methods and limits remain visible."
-    },
-    {
-        title: "Prepare for real use",
-        text: "A prototype is only the beginning. Useful technology needs continuity, care and a path into practice."
-    }
-];
-const outputs = [
-    {
-        title: "Open source work",
-        text: "Software designed for inspection, reuse and improvement."
-    },
-    {
+        icon: lucide_react__rspack_import_6["default"],
         title: "Applied research",
-        text: "Technical knowledge connected to real conditions."
+        description: "Investigate technical possibilities against real constraints before committing to implementation.",
+        href: "#what-we-do"
     },
     {
+        icon: lucide_react__rspack_import_7["default"],
         title: "Digital foundations",
-        text: "Systems and documentation prepared for durable use."
+        description: "Create durable architecture, software and documentation that can evolve together.",
+        href: "#technology"
     },
     {
-        title: "Methods and documentation",
-        text: "The context that lets useful work travel further."
+        icon: lucide_react__rspack_import_8["default"],
+        title: "Deployment pathways",
+        description: "Connect technical work to ownership, safeguards and practical operating conditions.",
+        href: "#where-we-help"
+    },
+    {
+        icon: lucide_react__rspack_import_9["default"],
+        title: "Open knowledge",
+        description: "Preserve methods and context so future teams can inspect, reuse and extend the work.",
+        href: "#looking-ahead"
     }
 ];
-const horizon = [
+const topics = [
     {
-        title: "Explore",
-        text: "Questions, public needs and technical possibilities worth testing carefully."
+        value: "research",
+        label: "Applied research",
+        title: "Research grounded in real conditions",
+        description: "We examine context, constraints and consequences before deciding what deserves to become infrastructure.",
+        links: [
+            "Technology assessment",
+            "Research methods",
+            "Open knowledge"
+        ]
     },
     {
-        title: "Develop",
-        text: "Products, systems and shared knowledge made stronger through practical use."
+        value: "foundations",
+        label: "Digital foundations",
+        title: "Systems designed to remain understandable",
+        description: "Architecture, software and documentation progress together instead of becoming disconnected deliverables.",
+        links: [
+            "Architecture direction",
+            "Shared foundations",
+            "Technical documentation"
+        ]
     },
     {
-        title: "Deploy",
-        text: "Technology prepared for the places and partnerships where it can matter."
+        value: "software",
+        label: "Open software",
+        title: "Technology prepared for inspection and reuse",
+        description: "Open technical work creates clearer paths for collaboration, extension and long-term maintenance.",
+        links: [
+            "Developer work",
+            "Reusable components",
+            "Open foundations"
+        ]
+    },
+    {
+        value: "deployment",
+        label: "Deployment",
+        title: "Responsibility prepared before release",
+        description: "Ownership, safeguards and operational continuity are treated as part of the technical system.",
+        links: [
+            "Deployment readiness",
+            "Operational continuity",
+            "Responsible release"
+        ]
+    },
+    {
+        value: "governance",
+        label: "Governance",
+        title: "Technical decisions with visible accountability",
+        description: "The reasoning behind a system remains available to the people responsible for its use and evolution.",
+        links: [
+            "Decision records",
+            "Responsible technology",
+            "Knowledge continuity"
+        ]
     }
 ];
 function HomePage() {
     return /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("main", {
-        className: "bg-[#f5f7f8] text-[#34405f] [font-family:var(--font-ft-kunst)]",
+        className: "opx-corporate-page bg-white text-[#151515] [font-family:var(--font-ft-kunst)]",
         children: [
             /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
                 id: "about",
-                className: "border-b border-[#d9e0e5] px-6 pb-16 pt-12 sm:px-8 sm:pb-20 sm:pt-16 lg:px-10 lg:pb-24 lg:pt-20",
+                className: "relative min-h-[620px] overflow-hidden bg-[#090909] text-white",
                 children: [
-                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                        className: "mx-auto grid max-w-[1320px] items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20",
-                        children: [
-                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                className: "max-w-[600px]",
-                                children: [
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                        className: "mb-6 text-[13px] font-semibold text-[#001391]",
-                                        children: "Opendex / Corporate home"
-                                    }, void 0, false, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 63,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h1", {
-                                        className: "max-w-[590px] text-[46px] font-medium leading-[1.02] text-[#070e46] sm:text-[62px] lg:text-[72px]",
-                                        children: "Useful technology, made to last."
-                                    }, void 0, false, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 64,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
-                                        className: "mt-6 max-w-[520px] text-[17px] leading-8 text-[#536078]",
-                                        children: "Opendex connects research, technical craft and open collaboration to create work people can understand, reuse and deploy."
-                                    }, void 0, false, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 67,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                        className: "mt-8 flex flex-wrap gap-3",
-                                        children: [
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
-                                                href: "#what-we-do",
-                                                className: primaryButtonClass,
-                                                children: [
-                                                    "Explore our work ",
-                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_3["default"], {
-                                                        "aria-hidden": "true",
-                                                        className: "h-4 w-4"
-                                                    }, void 0, false, {
-                                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                        lineNumber: 72,
-                                                        columnNumber: 34
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                lineNumber: 71,
-                                                columnNumber: 15
-                                            }, this),
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
-                                                href: "#technology",
-                                                className: outlineButtonClass,
-                                                children: "See technology"
-                                            }, void 0, false, {
-                                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                lineNumber: 74,
-                                                columnNumber: 15
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 70,
-                                        columnNumber: 13
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                lineNumber: 62,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("figure", {
-                                className: "relative aspect-[16/11] overflow-hidden rounded-[10px] bg-[#dfe6eb]",
-                                children: [
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppImage__rspack_import_1["default"], {
-                                        src: "/public/assets-for-opendex/identity-workspace-collaboration.webp",
-                                        alt: "Opendex team working together in a technical review session",
-                                        fill: true,
-                                        priority: true,
-                                        className: "object-cover object-center"
-                                    }, void 0, false, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 81,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("figcaption", {
-                                        className: "absolute bottom-4 left-4 right-4 flex items-center justify-between border border-white/30 bg-[#07111b]/75 px-4 py-3 text-[11px] text-white backdrop-blur-sm",
-                                        children: [
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("span", {
-                                                children: "Research / Practice / Direction"
-                                            }, void 0, false, {
-                                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                lineNumber: 89,
-                                                columnNumber: 15
-                                            }, this),
-                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("span", {
-                                                className: "text-[#b9d8f7]",
-                                                children: "Open by design"
-                                            }, void 0, false, {
-                                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                lineNumber: 90,
-                                                columnNumber: 15
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 88,
-                                        columnNumber: 13
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                lineNumber: 80,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                        lineNumber: 61,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("nav", {
-                        "aria-label": "Home sections",
-                        className: "mx-auto mt-16 grid max-w-[1320px] border-y border-[#d9e0e5] sm:grid-cols-4",
-                        children: [
-                            [
-                                "What we do",
-                                "#what-we-do"
-                            ],
-                            [
-                                "Where we help",
-                                "#where-we-help"
-                            ],
-                            [
-                                "Technology",
-                                "#technology"
-                            ],
-                            [
-                                "Looking ahead",
-                                "#looking-ahead"
-                            ]
-                        ].map((param, index)=>{
-                            let [label, href] = param;
-                            return /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
-                                href: href,
-                                className: `group flex items-center justify-between px-4 py-4 text-[13px] font-medium text-[#34405f] transition-colors hover:text-[#001391] ${index > 0 ? "border-t border-[#d9e0e5] sm:border-l sm:border-t-0" : ""}`,
-                                children: [
-                                    label,
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_3["default"], {
-                                        "aria-hidden": "true",
-                                        className: "h-4 w-4 text-[#001391] opacity-40 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:opacity-100"
-                                    }, void 0, false, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 104,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, label, true, {
-                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                lineNumber: 102,
-                                columnNumber: 13
-                            }, this);
-                        })
+                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppImage__rspack_import_1["default"], {
+                        src: "/public/assets-for-opendex/identity-workspace-collaboration.webp",
+                        alt: "A multidisciplinary team reviewing a connected technology architecture",
+                        fill: true,
+                        priority: true,
+                        className: "object-cover object-center lg:object-right"
                     }, void 0, false, {
                         fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                        lineNumber: 95,
+                        lineNumber: 104,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                        className: "absolute inset-0 bg-[linear-gradient(90deg,rgba(5,5,5,0.97)_0%,rgba(5,5,5,0.88)_40%,rgba(5,5,5,0.26)_76%,rgba(5,5,5,0.08)_100%)]",
+                        "aria-hidden": "true"
+                    }, void 0, false, {
+                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                        lineNumber: 111,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                        className: "relative mx-auto flex min-h-[620px] max-w-[1180px] items-center px-6 py-20 sm:px-8 lg:px-10",
+                        children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            className: "max-w-[590px]",
+                            children: [
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                    className: "text-[15px] font-medium text-[#9fc7ff]",
+                                    children: "Opendex"
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 114,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h1", {
+                                    className: "mt-5 text-balance text-[46px] font-medium leading-[1.02] text-white sm:text-[58px] lg:text-[64px]",
+                                    children: "Technology with its context intact."
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 115,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                    className: "mt-6 max-w-[535px] text-[18px] leading-7 text-white/78",
+                                    children: "Applied research, digital foundations and responsible deployment developed as one continuous practice."
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 118,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                    href: "#what-we-do",
+                                    className: `${primaryAction} mt-8 bg-[#0d5bd1] hover:bg-[#2472e2]`,
+                                    children: [
+                                        "Explore our work",
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_10["default"], {
+                                            "aria-hidden": "true",
+                                            className: "h-4 w-4 transition-transform group-hover:translate-x-1",
+                                            strokeWidth: 1.8
+                                        }, void 0, false, {
+                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                            lineNumber: 123,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 121,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 113,
+                            columnNumber: 11
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                        lineNumber: 112,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                lineNumber: 60,
+                lineNumber: 103,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
-                id: "what-we-do",
-                className: "border-b border-[#d9e0e5] bg-white px-6 py-20 sm:px-8 sm:py-24 lg:px-10",
+                "aria-labelledby": "featured-title",
+                className: "bg-[#ededed] px-6 py-16 sm:px-8 lg:px-10 lg:py-20",
                 children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                    className: "mx-auto max-w-[1320px]",
+                    className: "mx-auto max-w-[1180px]",
                     children: [
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                            className: "max-w-[760px]",
-                            children: [
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
-                                    className: "text-[36px] font-medium leading-[1.08] text-[#070e46] sm:text-[52px]",
-                                    children: "From a difficult question to something useful."
-                                }, void 0, false, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 113,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
-                                    className: "mt-5 max-w-[640px] text-[16px] leading-7 text-[#536078]",
-                                    children: "We keep the research, system and deployment decisions visible so the work can be understood by more than its original team."
-                                }, void 0, false, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 114,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
+                                id: "featured-title",
+                                className: "text-[18px] font-medium text-[#282828]",
+                                children: "Featured"
+                            }, void 0, false, {
+                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                lineNumber: 132,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
                             fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 112,
+                            lineNumber: 131,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                            className: "mt-14 grid border-t border-[#cfd8df] lg:grid-cols-[0.72fr_1.28fr]",
-                            children: [
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                    className: "border-b border-[#cfd8df] py-9 pr-8 lg:border-b-0 lg:border-r lg:py-11 lg:pr-12",
-                                    children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                        className: "max-w-[320px] text-[26px] leading-[1.18] text-[#070e46]",
-                                        children: "A disciplined way to make technology clearer, more durable and more useful."
-                                    }, void 0, false, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 121,
-                                        columnNumber: 15
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 120,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                    className: "lg:pl-12",
-                                    children: practices.map((practice)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("article", {
-                                            className: "grid gap-4 border-b border-[#d9e0e5] py-7 last:border-b-0 sm:grid-cols-[190px_1fr] sm:gap-8 lg:py-9",
+                            className: "mt-5 grid gap-5 lg:grid-cols-2",
+                            children: featuredUpdates.map((item, index)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                                    delay: index * 0.05,
+                                    children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_card__rspack_import_3.Card, {
+                                        className: "h-full rounded-[2px] border-[#c6c6c6] bg-[#f7f7f7] shadow-none transition-colors hover:border-[#8e8e8e]",
+                                        children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_card__rspack_import_3.CardContent, {
+                                            className: "flex h-full min-h-[230px] flex-col justify-between p-7 sm:p-8",
                                             children: [
-                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h3", {
-                                                    className: "text-[18px] font-medium leading-6 text-[#070e46]",
-                                                    children: practice.title
-                                                }, void 0, false, {
-                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                    lineNumber: 126,
-                                                    columnNumber: 19
-                                                }, this),
                                                 /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
                                                     children: [
                                                         /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
-                                                            className: "max-w-[500px] text-[15px] leading-6 text-[#536078]",
-                                                            children: practice.text
+                                                            className: "text-[12px] font-medium text-[#606060]",
+                                                            children: item.label
                                                         }, void 0, false, {
                                                             fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                            lineNumber: 128,
-                                                            columnNumber: 21
+                                                            lineNumber: 141,
+                                                            columnNumber: 23
                                                         }, this),
-                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
-                                                            href: practice.href,
-                                                            className: "mt-4 inline-flex items-center gap-1.5 text-[12px] font-medium text-[#001391] transition-transform hover:translate-x-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#001391]",
-                                                            children: [
-                                                                "Read the practice ",
-                                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_3["default"], {
-                                                                    "aria-hidden": "true",
-                                                                    className: "h-3.5 w-3.5"
-                                                                }, void 0, false, {
-                                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                                    lineNumber: 130,
-                                                                    columnNumber: 41
-                                                                }, this)
-                                                            ]
-                                                        }, void 0, true, {
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h3", {
+                                                            className: "mt-4 max-w-[470px] text-[26px] font-medium leading-[1.12] text-[#171717]",
+                                                            children: item.title
+                                                        }, void 0, false, {
                                                             fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                            lineNumber: 129,
-                                                            columnNumber: 21
+                                                            lineNumber: 142,
+                                                            columnNumber: 23
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                                            className: "mt-4 max-w-[500px] text-[15px] leading-6 text-[#555555]",
+                                                            children: item.description
+                                                        }, void 0, false, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 143,
+                                                            columnNumber: 23
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                    lineNumber: 127,
-                                                    columnNumber: 19
+                                                    lineNumber: 140,
+                                                    columnNumber: 21
+                                                }, this),
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                                    href: item.href,
+                                                    className: "group mt-7 inline-flex w-fit items-center gap-2 text-[13px] font-semibold text-[#005eb8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#005eb8]",
+                                                    children: [
+                                                        "Read the direction",
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_10["default"], {
+                                                            "aria-hidden": "true",
+                                                            className: "h-4 w-4 transition-transform group-hover:translate-x-1",
+                                                            strokeWidth: 1.8
+                                                        }, void 0, false, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 147,
+                                                            columnNumber: 23
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                    lineNumber: 145,
+                                                    columnNumber: 21
                                                 }, this)
                                             ]
-                                        }, practice.title, true, {
+                                        }, void 0, true, {
                                             fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 125,
-                                            columnNumber: 17
-                                        }, this))
-                                }, void 0, false, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 123,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 119,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                            className: "mt-16 border-y border-[#cfd8df] sm:grid sm:grid-cols-2 lg:grid-cols-3",
-                            children: [
-                                [
-                                    "Research",
-                                    "Questions grounded in real conditions."
-                                ],
-                                [
-                                    "Foundations",
-                                    "Systems made clear and reusable."
-                                ],
-                                [
-                                    "Deployment",
-                                    "Technology prepared for practical use."
-                                ]
-                            ].map((param, index)=>{
-                                let [title, text] = param;
-                                return /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                    className: `min-h-[132px] px-5 py-6 ${index > 0 ? "border-t border-[#d9e0e5] sm:border-l sm:border-t-0" : ""}`,
-                                    children: [
-                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                            className: "text-[16px] font-medium text-[#070e46]",
-                                            children: title
-                                        }, void 0, false, {
-                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 145,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                            className: "mt-3 max-w-[230px] text-[14px] leading-6 text-[#536078]",
-                                            children: text
-                                        }, void 0, false, {
-                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 146,
-                                            columnNumber: 17
+                                            lineNumber: 139,
+                                            columnNumber: 19
                                         }, this)
-                                    ]
-                                }, title, true, {
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 138,
+                                        columnNumber: 17
+                                    }, this)
+                                }, item.title, false, {
                                     fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 144,
-                                    columnNumber: 15
-                                }, this);
-                            })
-                        }, void 0, false, {
-                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 138,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                    lineNumber: 111,
-                    columnNumber: 9
-                }, this)
-            }, void 0, false, {
-                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                lineNumber: 110,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
-                id: "where-we-help",
-                className: "border-b border-[#cbd6e0] bg-[#e9f1f8] px-6 py-20 sm:px-8 sm:py-24 lg:px-10",
-                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                    className: "mx-auto max-w-[1320px]",
-                    children: [
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                            className: "max-w-[720px]",
-                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
-                                className: "text-[36px] font-medium leading-[1.08] text-[#070e46] sm:text-[52px]",
-                                children: "Better systems begin with better context."
-                            }, void 0, false, {
-                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                lineNumber: 156,
-                                columnNumber: 13
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 155,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                            className: "mt-14 grid border-t border-[#c0cfdb] md:grid-cols-3",
-                            children: challenges.map((challenge, index)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("article", {
-                                    className: `px-5 py-8 lg:px-8 lg:py-10 ${index > 0 ? "border-t border-[#c0cfdb] md:border-l md:border-t-0" : ""}`,
-                                    children: [
-                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                            className: "mb-8 h-px w-10 bg-[#001391]"
-                                        }, void 0, false, {
-                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 162,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h3", {
-                                            className: "text-[25px] font-medium leading-7 text-[#070e46]",
-                                            children: challenge.title
-                                        }, void 0, false, {
-                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 163,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
-                                            className: "mt-4 max-w-[300px] text-[15px] leading-6 text-[#536078]",
-                                            children: challenge.text
-                                        }, void 0, false, {
-                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 164,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, challenge.title, true, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 161,
+                                    lineNumber: 137,
                                     columnNumber: 15
                                 }, this))
                         }, void 0, false, {
                             fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 159,
+                            lineNumber: 135,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                            className: "mt-5 grid gap-5 md:grid-cols-3",
+                            children: latestUpdates.map((item, index)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                                    delay: 0.08 + index * 0.04,
+                                    children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_card__rspack_import_3.Card, {
+                                        className: "h-full rounded-[2px] border-[#d1d1d1] bg-white shadow-none transition-colors hover:border-[#8e8e8e]",
+                                        children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_card__rspack_import_3.CardContent, {
+                                            className: "flex min-h-[190px] h-full flex-col justify-between p-6",
+                                            children: [
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                                    children: [
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                                            className: "text-[11px] font-medium text-[#6b6b6b]",
+                                                            children: item.label
+                                                        }, void 0, false, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 161,
+                                                            columnNumber: 23
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h3", {
+                                                            className: "mt-4 text-[18px] font-medium leading-[1.25] text-[#202020]",
+                                                            children: item.title
+                                                        }, void 0, false, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 162,
+                                                            columnNumber: 23
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                    lineNumber: 160,
+                                                    columnNumber: 21
+                                                }, this),
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                                    href: item.href,
+                                                    "aria-label": `Read ${item.title}`,
+                                                    className: "group mt-6 inline-flex w-fit text-[#0066cc] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0066cc]",
+                                                    children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_10["default"], {
+                                                        "aria-hidden": "true",
+                                                        className: "h-4 w-4 transition-transform group-hover:translate-x-1",
+                                                        strokeWidth: 1.8
+                                                    }, void 0, false, {
+                                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                        lineNumber: 165,
+                                                        columnNumber: 23
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                    lineNumber: 164,
+                                                    columnNumber: 21
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                            lineNumber: 159,
+                                            columnNumber: 19
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 158,
+                                        columnNumber: 17
+                                    }, this)
+                                }, item.title, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 157,
+                                    columnNumber: 15
+                                }, this))
+                        }, void 0, false, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 155,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                    lineNumber: 154,
+                    lineNumber: 130,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                lineNumber: 153,
+                lineNumber: 129,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
-                className: "border-b border-[#d9e0e5] bg-white px-6 py-20 sm:px-8 sm:py-24 lg:px-10",
+                className: "px-6 py-20 sm:px-8 lg:px-10 lg:py-28",
                 children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                    className: "mx-auto grid max-w-[1320px] items-center gap-12 lg:grid-cols-[0.94fr_1.06fr] lg:gap-16",
+                    className: "mx-auto grid max-w-[1180px] gap-12 lg:grid-cols-[1.25fr_0.75fr] lg:items-center lg:gap-20",
                     children: [
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("figure", {
-                            className: "relative aspect-[16/10] overflow-hidden rounded-[10px] bg-[#dfe6eb]",
-                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppImage__rspack_import_1["default"], {
-                                src: "/public/assets-for-opendex/identity-workspace-collaboration.webp",
-                                alt: "Opendex team working together in a technical review session",
-                                fill: true,
-                                className: "object-cover object-center"
-                            }, void 0, false, {
-                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                lineNumber: 174,
-                                columnNumber: 13
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 173,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
                             children: [
                                 /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
-                                    className: "max-w-[620px] text-[36px] font-medium leading-[1.08] text-[#070e46] sm:text-[52px]",
-                                    children: "The work is designed to be examined."
+                                    className: "max-w-[720px] text-[36px] font-medium leading-[1.08] text-[#202020] sm:text-[44px]",
+                                    children: "Opendex develops research and technology for systems that need to remain useful over time."
                                 }, void 0, false, {
                                     fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 182,
+                                    lineNumber: 178,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
-                                    className: "mt-5 max-w-[540px] text-[16px] leading-7 text-[#536078]",
-                                    children: "Open decisions, practical documentation and clear system boundaries make it easier for other people to understand what was built and why."
+                                    className: "mt-6 max-w-[700px] text-[16px] leading-7 text-[#555555]",
+                                    children: "Our work connects evidence, architecture, software and operational knowledge so teams can move from uncertainty to responsible deployment without losing context."
                                 }, void 0, false, {
                                     fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 183,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
-                                    href: "#what-we-do",
-                                    className: "mt-7 inline-flex items-center gap-1.5 text-[13px] font-medium text-[#001391] transition-transform hover:translate-x-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#001391]",
-                                    children: [
-                                        "Understand the practice ",
-                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_3["default"], {
-                                            "aria-hidden": "true",
-                                            className: "h-4 w-4"
-                                        }, void 0, false, {
-                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 187,
-                                            columnNumber: 39
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 186,
+                                    lineNumber: 181,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 181,
+                            lineNumber: 177,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            className: "border-l-4 border-[#001391] pl-7",
+                            delay: 0.06,
+                            children: [
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                    className: "text-[15px] font-medium text-[#242424]",
+                                    children: "One body of work"
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 186,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                    className: "mt-3 text-[15px] leading-6 text-[#5f5f5f]",
+                                    children: "Research informs foundations. Foundations support deployment. Deployment produces knowledge for what comes next."
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 187,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                    href: "#where-we-help",
+                                    className: "group mt-5 inline-flex items-center gap-2 text-[13px] font-semibold text-[#005eb8]",
+                                    children: [
+                                        "Where we contribute",
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_10["default"], {
+                                            "aria-hidden": "true",
+                                            className: "h-4 w-4 transition-transform group-hover:translate-x-1",
+                                            strokeWidth: 1.8
+                                        }, void 0, false, {
+                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                            lineNumber: 192,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 190,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 185,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                    lineNumber: 172,
+                    lineNumber: 176,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                lineNumber: 171,
+                lineNumber: 175,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
-                id: "technology",
-                className: "border-b border-[#d9e0e5] bg-[#f5f7f8] px-6 py-20 sm:px-8 sm:py-24 lg:px-10",
+                id: "what-we-do",
+                className: "bg-[#120f20] px-6 py-20 text-white sm:px-8 lg:px-10 lg:py-28",
                 children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                    className: "mx-auto max-w-[1320px]",
-                    children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                        className: "grid items-start gap-12 lg:grid-cols-[1.06fr_0.94fr] lg:gap-16",
-                        children: [
-                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("figure", {
-                                className: "relative aspect-[16/10] overflow-hidden rounded-[10px] bg-[#dfe6eb]",
-                                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppImage__rspack_import_1["default"], {
-                                    src: "/public/assets-for-opendex/identity-architecture-review.webp",
-                                    alt: "Hands reviewing a technical system diagram beside a laptop",
-                                    fill: true,
-                                    className: "object-cover object-center"
+                    className: "mx-auto max-w-[1180px]",
+                    children: [
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            className: "mx-auto max-w-[760px] text-center",
+                            children: [
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                    className: "text-[14px] font-medium text-[#b9b2cc]",
+                                    children: "Build on a reliable foundation"
                                 }, void 0, false, {
                                     fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 197,
-                                    columnNumber: 15
+                                    lineNumber: 201,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
+                                    className: "mt-4 text-balance text-[38px] font-medium leading-[1.06] text-white sm:text-[50px]",
+                                    children: "Research, technology and deployment that stay connected."
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 202,
+                                    columnNumber: 13
                                 }, this)
-                            }, void 0, false, {
-                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                lineNumber: 196,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                className: "lg:pt-6",
+                            ]
+                        }, void 0, true, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 200,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            className: "mt-12 border border-white/20 bg-[#17151b] p-7 sm:p-9",
+                            delay: 0.05,
+                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                className: "grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center",
                                 children: [
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
-                                        className: "max-w-[560px] text-[36px] font-medium leading-[1.08] text-[#070e46] sm:text-[52px]",
-                                        children: "Work made to remain useful beyond a single moment."
-                                    }, void 0, false, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 205,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
-                                        className: "mt-5 max-w-[520px] text-[16px] leading-7 text-[#536078]",
-                                        children: "We produce practical technology and the knowledge needed to understand where it fits, how it works and how it can keep improving."
-                                    }, void 0, false, {
-                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                        lineNumber: 206,
-                                        columnNumber: 15
-                                    }, this),
                                     /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                        className: "mt-9 border-t border-[#cfd8df]",
-                                        children: outputs.map((output)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                                className: "grid gap-2 border-b border-[#d9e0e5] py-5 sm:grid-cols-[190px_1fr] sm:gap-8",
-                                                children: [
-                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                                        className: "text-[15px] font-medium text-[#070e46]",
-                                                        children: output.title
-                                                    }, void 0, false, {
-                                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                        lineNumber: 212,
-                                                        columnNumber: 21
-                                                    }, this),
-                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                                        className: "text-[14px] leading-6 text-[#536078]",
-                                                        children: output.text
-                                                    }, void 0, false, {
-                                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                                        lineNumber: 213,
-                                                        columnNumber: 21
-                                                    }, this)
-                                                ]
-                                            }, output.title, true, {
+                                        children: [
+                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                                className: "text-[12px] font-medium text-white/55",
+                                                children: "Featured practice"
+                                            }, void 0, false, {
+                                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                lineNumber: 210,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h3", {
+                                                className: "mt-4 text-[30px] font-medium text-white",
+                                                children: "One continuous technical direction"
+                                            }, void 0, false, {
                                                 fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
                                                 lineNumber: 211,
-                                                columnNumber: 19
-                                            }, this))
-                                    }, void 0, false, {
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                                className: "mt-4 max-w-[650px] text-[15px] leading-6 text-white/65",
+                                                children: "Decisions, implementation and operational context remain connected instead of becoming separate deliverables."
+                                            }, void 0, false, {
+                                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                lineNumber: 212,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
                                         fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
                                         lineNumber: 209,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppImage__rspack_import_1["default"], {
+                                        src: "/public/assets-for-opendex/lgoo-opendex-white.svg",
+                                        alt: "",
+                                        width: 78,
+                                        height: 78,
+                                        className: "h-[64px] w-[64px] opacity-90"
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 216,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                lineNumber: 204,
+                                lineNumber: 208,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 207,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                            className: "mt-5 grid gap-5 md:grid-cols-2",
+                            children: capabilities.map((item, index)=>{
+                                const Icon = item.icon;
+                                return /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                                    delay: 0.07 + index * 0.04,
+                                    children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_card__rspack_import_3.Card, {
+                                        className: "h-full rounded-none border-white/20 bg-[#171717] text-white shadow-none transition-colors hover:border-white/45",
+                                        children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_card__rspack_import_3.CardContent, {
+                                            className: "flex min-h-[270px] h-full flex-col justify-between p-7 sm:p-8",
+                                            children: [
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                                    children: [
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(Icon, {
+                                                            "aria-hidden": "true",
+                                                            className: "h-8 w-8 text-[#8bbcff]",
+                                                            strokeWidth: 1.5
+                                                        }, void 0, false, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 228,
+                                                            columnNumber: 25
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h3", {
+                                                            className: "mt-6 text-[24px] font-medium text-white",
+                                                            children: item.title
+                                                        }, void 0, false, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 229,
+                                                            columnNumber: 25
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                                            className: "mt-4 max-w-[430px] text-[15px] leading-6 text-white/62",
+                                                            children: item.description
+                                                        }, void 0, false, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 230,
+                                                            columnNumber: 25
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                    lineNumber: 227,
+                                                    columnNumber: 23
+                                                }, this),
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                                    href: item.href,
+                                                    className: lightAction,
+                                                    children: [
+                                                        "Explore this work",
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_10["default"], {
+                                                            "aria-hidden": "true",
+                                                            className: "h-4 w-4 transition-transform group-hover:translate-x-1",
+                                                            strokeWidth: 1.8
+                                                        }, void 0, false, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 234,
+                                                            columnNumber: 25
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                    lineNumber: 232,
+                                                    columnNumber: 23
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                            lineNumber: 226,
+                                            columnNumber: 21
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 225,
+                                        columnNumber: 19
+                                    }, this)
+                                }, item.title, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 224,
+                                    columnNumber: 17
+                                }, this);
+                            })
+                        }, void 0, false, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 220,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            className: "mt-8 flex justify-center",
+                            delay: 0.08,
+                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                href: "#technology",
+                                className: "group inline-flex h-10 items-center gap-3 bg-[#0066cc] px-5 text-[13px] font-semibold text-white transition-colors hover:bg-[#1e7bd7]",
+                                children: [
+                                    "Explore technology",
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_10["default"], {
+                                        "aria-hidden": "true",
+                                        className: "h-4 w-4 transition-transform group-hover:translate-x-1",
+                                        strokeWidth: 1.8
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 246,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                lineNumber: 244,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 243,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                    lineNumber: 199,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                lineNumber: 198,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
+                id: "where-we-help",
+                className: "px-6 py-20 sm:px-8 lg:px-10 lg:py-28",
+                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                    className: "mx-auto grid max-w-[1180px] items-center gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20",
+                    children: [
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            children: [
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                    className: "text-[14px] font-medium text-[#001391]",
+                                    children: "Where we help"
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 255,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
+                                    className: "mt-4 text-balance text-[36px] font-medium leading-[1.08] text-[#202020] sm:text-[44px]",
+                                    children: "Enterprise-ready foundations for difficult technical decisions."
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 256,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                    className: "mt-6 max-w-[520px] text-[16px] leading-7 text-[#555555]",
+                                    children: "Opendex contributes when teams need clearer direction, shared understanding, long-term continuity and visible responsibility."
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 259,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                    className: "mt-8 grid gap-3 sm:grid-cols-2",
+                                    children: [
+                                        "Technical direction",
+                                        "Shared understanding",
+                                        "Operational continuity",
+                                        "Responsible deployment"
+                                    ].map((item)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                            className: "flex items-center gap-3 border-t border-[#d7d7d7] py-4 text-[14px] font-medium text-[#303030]",
+                                            children: [
+                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_11["default"], {
+                                                    "aria-hidden": "true",
+                                                    className: "h-4 w-4 shrink-0 text-[#001391]",
+                                                    strokeWidth: 1.7
+                                                }, void 0, false, {
+                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                    lineNumber: 265,
+                                                    columnNumber: 19
+                                                }, this),
+                                                item
+                                            ]
+                                        }, item, true, {
+                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                            lineNumber: 264,
+                                            columnNumber: 17
+                                        }, this))
+                                }, void 0, false, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 262,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 254,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            className: "relative min-h-[430px] overflow-hidden border border-[#d0d0d0] sm:min-h-[540px]",
+                            delay: 0.06,
+                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppImage__rspack_import_1["default"], {
+                                src: "/public/assets-for-opendex/identity-architecture-review.webp",
+                                alt: "A technology architecture being reviewed before implementation",
+                                fill: true,
+                                className: "object-cover object-center"
+                            }, void 0, false, {
+                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                lineNumber: 272,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 271,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                    lineNumber: 253,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                lineNumber: 252,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
+                id: "technology",
+                className: "border-y border-[#d8d8d8] bg-[#fafafa] px-6 py-20 sm:px-8 lg:px-10 lg:py-28",
+                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                    className: "mx-auto max-w-[1180px]",
+                    children: [
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            className: "flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between",
+                            children: [
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                    children: [
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                            className: "text-[14px] font-medium text-[#001391]",
+                                            children: "Technology topics"
+                                        }, void 0, false, {
+                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                            lineNumber: 286,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
+                                            className: "mt-4 text-[36px] font-medium leading-[1.08] text-[#202020] sm:text-[44px]",
+                                            children: "Explore the work by discipline."
+                                        }, void 0, false, {
+                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                            lineNumber: 287,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 285,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                    href: "/developers",
+                                    className: "group inline-flex h-10 w-fit items-center gap-3 border border-[#555555] px-5 text-[13px] font-semibold text-[#202020] transition-colors hover:bg-[#202020] hover:text-white",
+                                    children: [
+                                        "See developer work",
+                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_12["default"], {
+                                            "aria-hidden": "true",
+                                            className: "h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5",
+                                            strokeWidth: 1.8
+                                        }, void 0, false, {
+                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                            lineNumber: 291,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                    lineNumber: 289,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 284,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                            className: "mt-10",
+                            delay: 0.05,
+                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_tabs__rspack_import_4.Tabs, {
+                                defaultValue: "research",
+                                orientation: "vertical",
+                                className: "grid gap-8 lg:grid-cols-[240px_1fr] lg:gap-0",
+                                children: [
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_tabs__rspack_import_4.TabsList, {
+                                        className: "flex h-auto w-full flex-col items-stretch justify-start rounded-none border-l border-[#cfcfcf] bg-transparent p-0 text-left",
+                                        children: topics.map((topic)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_tabs__rspack_import_4.TabsTrigger, {
+                                                value: topic.value,
+                                                className: "min-h-11 justify-start rounded-none border-l-2 border-transparent px-5 py-3 text-left text-[13px] font-medium text-[#5f5f5f] shadow-none data-[state=active]:border-[#001391] data-[state=active]:bg-white data-[state=active]:text-[#001391] data-[state=active]:shadow-none",
+                                                children: topic.label
+                                            }, topic.value, false, {
+                                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                lineNumber: 299,
+                                                columnNumber: 19
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 297,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                        className: "min-h-[390px] border border-[#d3d3d3] bg-white p-7 sm:p-10 lg:border-l-0",
+                                        children: topics.map((topic)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_ui_tabs__rspack_import_4.TabsContent, {
+                                                value: topic.value,
+                                                className: "m-0 focus-visible:ring-[#001391]",
+                                                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                                    className: "grid gap-12 lg:grid-cols-[1.15fr_0.85fr]",
+                                                    children: [
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                                            children: [
+                                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                                                    className: "text-[12px] font-medium text-[#6b6b6b]",
+                                                                    children: topic.label
+                                                                }, void 0, false, {
+                                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                    lineNumber: 314,
+                                                                    columnNumber: 25
+                                                                }, this),
+                                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h3", {
+                                                                    className: "mt-4 max-w-[600px] text-[30px] font-medium leading-[1.12] text-[#202020] sm:text-[36px]",
+                                                                    children: topic.title
+                                                                }, void 0, false, {
+                                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                    lineNumber: 315,
+                                                                    columnNumber: 25
+                                                                }, this),
+                                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                                                    className: "mt-5 max-w-[620px] text-[15px] leading-7 text-[#555555]",
+                                                                    children: topic.description
+                                                                }, void 0, false, {
+                                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                    lineNumber: 316,
+                                                                    columnNumber: 25
+                                                                }, this),
+                                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                                                    href: "#what-we-do",
+                                                                    className: "group mt-7 inline-flex items-center gap-2 text-[13px] font-semibold text-[#005eb8]",
+                                                                    children: [
+                                                                        "Read more",
+                                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_10["default"], {
+                                                                            "aria-hidden": "true",
+                                                                            className: "h-4 w-4 transition-transform group-hover:translate-x-1",
+                                                                            strokeWidth: 1.8
+                                                                        }, void 0, false, {
+                                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                            lineNumber: 319,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    ]
+                                                                }, void 0, true, {
+                                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                    lineNumber: 317,
+                                                                    columnNumber: 25
+                                                                }, this)
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 313,
+                                                            columnNumber: 23
+                                                        }, this),
+                                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                                            children: [
+                                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                                                    className: "text-[12px] font-medium text-[#6b6b6b]",
+                                                                    children: "Related work"
+                                                                }, void 0, false, {
+                                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                    lineNumber: 323,
+                                                                    columnNumber: 25
+                                                                }, this),
+                                                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("ul", {
+                                                                    className: "mt-4 border-t border-[#dedede]",
+                                                                    children: topic.links.map((link)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("li", {
+                                                                            className: "border-b border-[#dedede]",
+                                                                            children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                                                                href: "#what-we-do",
+                                                                                className: "group flex min-h-12 items-center justify-between gap-4 text-[14px] font-medium text-[#005eb8]",
+                                                                                children: [
+                                                                                    link,
+                                                                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_10["default"], {
+                                                                                        "aria-hidden": "true",
+                                                                                        className: "h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1",
+                                                                                        strokeWidth: 1.8
+                                                                                    }, void 0, false, {
+                                                                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                                        lineNumber: 329,
+                                                                                        columnNumber: 33
+                                                                                    }, this)
+                                                                                ]
+                                                                            }, void 0, true, {
+                                                                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                                lineNumber: 327,
+                                                                                columnNumber: 31
+                                                                            }, this)
+                                                                        }, link, false, {
+                                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                            lineNumber: 326,
+                                                                            columnNumber: 29
+                                                                        }, this))
+                                                                }, void 0, false, {
+                                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                                    lineNumber: 324,
+                                                                    columnNumber: 25
+                                                                }, this)
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                            lineNumber: 322,
+                                                            columnNumber: 23
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                    lineNumber: 312,
+                                                    columnNumber: 21
+                                                }, this)
+                                            }, topic.value, false, {
+                                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                                lineNumber: 311,
+                                                columnNumber: 19
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 309,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                lineNumber: 296,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                            lineNumber: 295,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                    lineNumber: 283,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                lineNumber: 282,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
+                id: "looking-ahead",
+                className: "bg-[#ededed] px-6 py-20 sm:px-8 lg:px-10 lg:py-24",
+                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                    className: "mx-auto max-w-[1180px]",
+                    children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_pages_home_HomeMotion__rspack_import_5.Reveal, {
+                        className: "grid gap-10 lg:grid-cols-[1fr_auto] lg:items-center",
+                        children: [
+                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
+                                children: [
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                        className: "text-[14px] font-medium text-[#001391]",
+                                        children: "Looking ahead"
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 348,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
+                                        className: "mt-4 max-w-[720px] text-[36px] font-medium leading-[1.08] text-[#202020] sm:text-[44px]",
+                                        children: "Future programmes built on open foundations and shared technical direction."
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 349,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
+                                        className: "mt-5 max-w-[680px] text-[15px] leading-7 text-[#555555]",
+                                        children: "Opendex is preparing technology and partnerships that can carry this work into wider practical use."
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 352,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                lineNumber: 347,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
+                                href: "/developers",
+                                className: primaryAction,
+                                children: [
+                                    "See what we are building",
+                                    /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_10["default"], {
+                                        "aria-hidden": "true",
+                                        className: "h-4 w-4 transition-transform group-hover:translate-x-1",
+                                        strokeWidth: 1.8
+                                    }, void 0, false, {
+                                        fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                        lineNumber: 358,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
+                                lineNumber: 356,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                        lineNumber: 195,
+                        lineNumber: 346,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                    lineNumber: 194,
+                    lineNumber: 345,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                lineNumber: 193,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
-                id: "looking-ahead",
-                className: "border-b border-[#132d46] bg-[#07111b] px-6 py-20 text-white sm:px-8 sm:py-24 lg:px-10",
-                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                    className: "mx-auto max-w-[1320px]",
-                    children: [
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                            className: "max-w-[760px]",
-                            children: [
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
-                                    className: "text-[36px] font-medium leading-[1.08] sm:text-[52px]",
-                                    children: "A growing body of technology, prepared for deployment."
-                                }, void 0, false, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 225,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
-                                    className: "mt-5 max-w-[630px] text-[16px] leading-7 text-white/70",
-                                    children: "Opendex is building toward future programmes, products and partnerships that can bring useful technology into wider use."
-                                }, void 0, false, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 226,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 224,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                            className: "mt-14 grid border-t border-white/20 md:grid-cols-3",
-                            children: horizon.map((item, index)=>/*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("article", {
-                                    className: `px-5 py-8 lg:px-8 lg:py-10 ${index > 0 ? "border-t border-white/20 md:border-l md:border-t-0" : ""}`,
-                                    children: [
-                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                                            className: "mb-8 h-px w-10 bg-[#78b8f6]"
-                                        }, void 0, false, {
-                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 234,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h3", {
-                                            className: "text-[27px] font-medium leading-7",
-                                            children: item.title
-                                        }, void 0, false, {
-                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 235,
-                                            columnNumber: 17
-                                        }, this),
-                                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
-                                            className: "mt-4 max-w-[300px] text-[15px] leading-6 text-white/70",
-                                            children: item.text
-                                        }, void 0, false, {
-                                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                            lineNumber: 236,
-                                            columnNumber: 17
-                                        }, this)
-                                    ]
-                                }, item.title, true, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 233,
-                                    columnNumber: 15
-                                }, this))
-                        }, void 0, false, {
-                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 231,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                    lineNumber: 223,
-                    columnNumber: 9
-                }, this)
-            }, void 0, false, {
-                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                lineNumber: 222,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("section", {
-                className: "bg-[#78b8f6] px-6 py-16 text-[#07111b] sm:px-8 sm:py-20 lg:px-10",
-                children: /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                    className: "mx-auto grid max-w-[1320px] items-center gap-8 lg:grid-cols-[1fr_auto]",
-                    children: [
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("div", {
-                            children: [
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("h2", {
-                                    className: "max-w-[720px] text-[36px] font-medium leading-[1.04] sm:text-[52px]",
-                                    children: "Build work that lasts beyond the prototype."
-                                }, void 0, false, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 246,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)("p", {
-                                    className: "mt-4 max-w-[580px] text-[15px] leading-6 text-[#1a4c75]",
-                                    children: "Follow the work, the thinking and the technology Opendex is shaping over time."
-                                }, void 0, false, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 247,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 245,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(_components_compat_AppLink__rspack_import_2["default"], {
-                            href: "#about",
-                            className: "inline-flex h-11 items-center gap-2 rounded-[4px] bg-[#07111b] px-5 text-[13px] font-semibold text-white transition-transform hover:-translate-y-px hover:bg-[#152635] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#07111b]",
-                            children: [
-                                "Return to Opendex ",
-                                /*#__PURE__*/ (0,react_jsx_dev_runtime__rspack_import_0.jsxDEV)(lucide_react__rspack_import_4["default"], {
-                                    "aria-hidden": "true",
-                                    className: "h-4 w-4"
-                                }, void 0, false, {
-                                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                                    lineNumber: 250,
-                                    columnNumber: 31
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                            lineNumber: 249,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                    lineNumber: 244,
-                    columnNumber: 9
-                }, this)
-            }, void 0, false, {
-                fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-                lineNumber: 243,
+                lineNumber: 344,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "/home/aguzman/Documentos/opendex-site/src/pages/home/HomePage.tsx",
-        lineNumber: 59,
+        lineNumber: 102,
         columnNumber: 5
     }, this);
 }
@@ -6475,7 +6921,7 @@ window.__assetPrefix__ = '';
 
 },function(__webpack_require__) {
 var __webpack_exec__ = function(moduleId) { return __webpack_require__(__webpack_require__.s = moduleId) }
-__webpack_require__.O(0, ["lib-polyfill","lib-react","vendors-node_modules_fluentui_react-icons_lib_icons_chunk-1_js-node_modules_lucide-react_dist-8611eb"], function() {
+__webpack_require__.O(0, ["lib-polyfill","lib-react","vendors-node_modules_fluentui_react-icons_lib_icons_chunk-1_js-node_modules_lucide-react_dist-507b24"], function() {
         return __webpack_exec__("./node_modules/@rspack/plugin-react-refresh/client/reactRefreshEntry.js"), __webpack_exec__("data:text/javascript,import%20%7B%20init%20%7D%20from%20'%2Fhome%2Faguzman%2FDocumentos%2Fopendex-site%2Fnode_modules%2F%40rsbuild%2Fcore%2Fdist%2Fclient%2Fhmr.js'%3B%0A%0A%0Ainit(%0A%20%20'a7d71c2b16f5db58'%2C%0A%20%20%7B%22path%22%3A%22%2Fwebpack-hmr%22%2C%22port%22%3A8080%2C%22host%22%3A%22%22%2C%22overlay%22%3Afalse%2C%22reconnect%22%3A100%2C%22logLevel%22%3A%22info%22%7D%2C%0A%20%20%22localhost%22%2C%0A%20%208080%2C%0A%20%20%22%2F%22%2C%0A%20%20true%2C%0A%20%20true%2C%0A%20%20%22info%22%0A)%0A"), __webpack_exec__("data:text/javascript;charset=utf-8,window.__assetPrefix__%20%3D%20''%3B"), __webpack_exec__("data:text/javascript,import%20%22core-js%22%3B"), __webpack_exec__("./src/entry.tsx");
       });
 var __webpack_exports__ = __webpack_require__.O();

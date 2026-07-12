@@ -451,6 +451,33 @@
   }
 }
 
+.opx-corporate-page {
+  --opx-corporate-ink: #151515;
+  --opx-corporate-muted: #555555;
+  --opx-corporate-line: #d3d3d3;
+  --opx-corporate-accent: #001391;
+  background: #ffffff;
+}
+
+.opx-corporate-page ::selection {
+  color: #ffffff;
+  background: #001391;
+}
+
+.opx-corporate-page section[id] {
+  scroll-margin-top: 92px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opx-corporate-page *,
+  .opx-corporate-page *::before,
+  .opx-corporate-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
 :root {
   --color-blue-zodiac-50: #ecf9ff;
   --color-blue-zodiac-100: #d3f1ff;
