@@ -1,0 +1,54 @@
+                                 Opendex License
+                           Version 1.0, July 2022
+                        http://www.opendex.dev/licenses/
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+
+1. DEFINITIONS  
+- "License" shall mean the terms and conditions for use as defined by this document.  
+- "Licensor" shall mean Opendex Cloud Mexico, the copyright owner of the Software.  
+- "Software" shall mean the work of authorship, whether in source or object form, developed by Opendex Cloud Mexico, including but not limited to software source code, compiled object code, documentation, and configuration files.  
+- "User" shall mean an individual or entity employed by or explicitly authorized by Opendex Cloud Mexico to use the Software under this License.  
+- "Authorized Use" shall mean the use of the Software solely for the internal business operations of Opendex Cloud Mexico or its authorized affiliates.
+
+2. GRANT OF LICENSE  
+Subject to the terms and conditions of this License, Opendex Cloud Mexico grants to the User a non-exclusive, non-transferable, non-sublicensable, and revocable license to use the Software solely for Authorized Use within Opendex Cloud Mexico. No other rights are granted under this License.
+
+3. RESTRICTIONS  
+The User is expressly prohibited from:  
+(a) Copying, modifying, adapting, translating, or creating derivative works of the Software.  
+(b) Distributing, sublicensing, selling, leasing, lending, or transferring the Software, in whole or in part, to any third party.  
+(c) Reverse engineering, decompiling, disassembling, or attempting to derive the source code of the Software.  
+(d) Using the Software for any purpose other than Authorized Use, including any commercial use outside Opendex Cloud Mexico or for the benefit of third parties.  
+(e) Publishing, sharing, or disclosing the Software, in whole or in part, in any medium, including public or private repositories.  
+(f) Removing or altering any copyright, trademark, or other proprietary notices included in or attached to the Software.
+
+4. OWNERSHIPS 
+The Software is the exclusive property of Opendex Cloud Mexico. All rights, title, and interest in the Software, including all associated copyrights, patents, trademarks, and trade secrets, remain with Opendex Cloud Mexico. No ownership rights are transferred to the User under this License.
+
+5. TERMINATION
+This License is effective until terminated. The License will terminate automatically without notice from the Licensor if the User fails to comply with any provision of this License. Upon termination, the User must immediately cease all use of the Software and destroy all copies of the Software in their possession or control.
+
+6. DISCLAIMER OF WARRANTY 
+The Software is provided "AS IS," without warranties of any kind, whether express or implied, including but not limited to warranties of title, non-infringement, merchantability, or fitness for a particular purpose. Opendex Cloud Mexico does not warrant that the Software will be error-free or meet the User’s requirements.
+
+7. LIMITATION OF LIABILITY 
+To the fullest extent permitted by applicable law, Opendex Cloud Mexico shall not be liable for any direct, indirect, incidental, special, consequential, or exemplary damages, including but not limited to damages for loss of profits, goodwill, use, data, or other intangible losses, arising from the use or inability to use the Software.
+
+8. GOVERNING LAW 
+This License shall be governed by and construed in accordance with the laws of Mexico. Any disputes arising under or in connection with this License shall be resolved exclusively in the competent courts of Mexico City, Mexico.
+
+9. CONTACT INFORMATION
+For inquiries regarding this License, contact Opendex Cloud Mexico at legal@opendex.com or address].
+
+END OF TERMS AND CONDITIONS
+How to Apply This License
+To apply this License to your Software, attach the following notice to the Software, replacing [insert contact email or address] with your company’s contact information:  
+
+
+Copyright © 2025 Opendex Cloud Mexico. All rights reserved.
+
+This Software is licensed under the Opendex Cloud Mexico Proprietary Software License. 
+Use, reproduction, or distribution of this Software is strictly prohibited except as expressly permitted by the License. 
+Contact Opendex Cloud Mexico at legal@opendex.com for further information.

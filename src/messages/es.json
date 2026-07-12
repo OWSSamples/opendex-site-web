@@ -1,0 +1,127 @@
+{
+  "header": {
+    "navigation": [
+      {
+        "title": "Matriz",
+        "href": "/es",
+        "dropdown": false
+      },
+      {
+        "title": "Gobierno",
+        "href": "/es#gobierno",
+        "dropdown": true,
+        "submenu": [
+          {
+            "title": "Direccion estrategica",
+            "description": "Prioridades, capital y vision institucional.",
+            "href": "/es#gobierno"
+          },
+          {
+            "title": "Comites",
+            "description": "Revision ejecutiva y criterios de aprobacion.",
+            "href": "/es#gobierno"
+          },
+          {
+            "title": "Politicas",
+            "description": "Lineamientos comunes para toda la organizacion.",
+            "href": "/es#gobierno"
+          },
+          {
+            "title": "Auditoria",
+            "description": "Evidencia documental y trazabilidad.",
+            "href": "/es#gobierno"
+          }
+        ]
+      },
+      {
+        "title": "Estructura",
+        "href": "/es#estructura",
+        "dropdown": true,
+        "submenu": [
+          {
+            "title": "Unidades",
+            "description": "Areas coordinadas bajo una direccion comun.",
+            "href": "/es#estructura"
+          },
+          {
+            "title": "Responsables",
+            "description": "Mandatos claros y seguimiento ejecutivo.",
+            "href": "/es#estructura"
+          },
+          {
+            "title": "Continuidad",
+            "description": "Memoria corporativa y control institucional.",
+            "href": "/es#estructura"
+          }
+        ]
+      },
+      {
+        "title": "Riesgo",
+        "href": "/es#gobierno",
+        "dropdown": false
+      },
+      {
+        "title": "Contacto",
+        "href": "mailto:contacto@opendex.dev",
+        "dropdown": false
+      }
+    ],
+    "contactSales": "Relaciones corporativas",
+    "register": "Contacto"
+  },
+  "heroSection": {
+    "announcement": "Matriz corporativa de Opendex.",
+    "readMore": "Conocer mas",
+    "title": "La estructura que dirige, protege y alinea a Opendex.",
+    "subtitle": "Gobierno, control y continuidad institucional para coordinar decisiones de alto impacto.",
+    "getStarted": "Ver gobierno",
+    "learnMore": "Ver estructura"
+  },
+  "footer": {
+    "links": {
+      "matriz": {
+        "title": "Matriz",
+        "links": [
+          { "name": "Vision institucional", "href": "/es" },
+          { "name": "Gobierno corporativo", "href": "/es#gobierno" },
+          { "name": "Estructura organizacional", "href": "/es#estructura" },
+          { "name": "Continuidad", "href": "/es#estructura" }
+        ]
+      },
+      "gobierno": {
+        "title": "Gobierno",
+        "links": [
+          { "name": "Direccion estrategica", "href": "/es#gobierno" },
+          { "name": "Comites", "href": "/es#gobierno" },
+          { "name": "Politicas internas", "href": "/es#gobierno" },
+          { "name": "Auditoria", "href": "/es#gobierno" }
+        ]
+      },
+      "control": {
+        "title": "Control",
+        "links": [
+          { "name": "Riesgo institucional", "href": "/es#gobierno" },
+          { "name": "Cumplimiento", "href": "/es#gobierno" },
+          { "name": "Revision ejecutiva", "href": "/es#estructura" },
+          { "name": "Evidencia documental", "href": "/es#estructura" }
+        ]
+      },
+      "relaciones": {
+        "title": "Relaciones",
+        "links": [
+          { "name": "Contacto corporativo", "href": "mailto:contacto@opendex.dev" },
+          { "name": "Aliados institucionales", "href": "mailto:contacto@opendex.dev" },
+          { "name": "Comunicacion oficial", "href": "mailto:contacto@opendex.dev" }
+        ]
+      }
+    },
+    "bottomLinks": [
+      { "name": "Contacto", "href": "mailto:contacto@opendex.dev" },
+      { "name": "Privacidad", "href": "#" },
+      { "name": "Aviso legal", "href": "#" },
+      { "name": "Gobierno corporativo", "href": "/es#gobierno" }
+    ],
+    "language": "Espanol (Mexico)",
+    "privacyOptions": "Opciones de privacidad"
+  }
+}

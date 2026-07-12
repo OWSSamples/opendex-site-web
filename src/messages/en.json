@@ -1,0 +1,127 @@
+{
+  "header": {
+    "navigation": [
+      {
+        "title": "Parent",
+        "href": "/en",
+        "dropdown": false
+      },
+      {
+        "title": "Governance",
+        "href": "/en#governance",
+        "dropdown": true,
+        "submenu": [
+          {
+            "title": "Strategic direction",
+            "description": "Priorities, capital and institutional vision.",
+            "href": "/en#governance"
+          },
+          {
+            "title": "Committees",
+            "description": "Executive review and approval criteria.",
+            "href": "/en#governance"
+          },
+          {
+            "title": "Policies",
+            "description": "Common guidelines for the organization.",
+            "href": "/en#governance"
+          },
+          {
+            "title": "Audit",
+            "description": "Documented evidence and traceability.",
+            "href": "/en#governance"
+          }
+        ]
+      },
+      {
+        "title": "Structure",
+        "href": "/en#structure",
+        "dropdown": true,
+        "submenu": [
+          {
+            "title": "Units",
+            "description": "Areas coordinated under one direction.",
+            "href": "/en#structure"
+          },
+          {
+            "title": "Accountability",
+            "description": "Clear mandates and executive oversight.",
+            "href": "/en#structure"
+          },
+          {
+            "title": "Continuity",
+            "description": "Corporate memory and institutional control.",
+            "href": "/en#structure"
+          }
+        ]
+      },
+      {
+        "title": "Risk",
+        "href": "/en#governance",
+        "dropdown": false
+      },
+      {
+        "title": "Contact",
+        "href": "mailto:contacto@opendex.dev",
+        "dropdown": false
+      }
+    ],
+    "contactSales": "Corporate relations",
+    "register": "Contact"
+  },
+  "heroSection": {
+    "announcement": "Corporate parent of Opendex.",
+    "readMore": "Learn more",
+    "title": "The structure that directs, protects and aligns Opendex.",
+    "subtitle": "Governance, control and institutional continuity for high-impact decisions.",
+    "getStarted": "View governance",
+    "learnMore": "View structure"
+  },
+  "footer": {
+    "links": {
+      "parent": {
+        "title": "Parent",
+        "links": [
+          { "name": "Institutional vision", "href": "/en" },
+          { "name": "Corporate governance", "href": "/en#governance" },
+          { "name": "Organizational structure", "href": "/en#structure" },
+          { "name": "Continuity", "href": "/en#structure" }
+        ]
+      },
+      "governance": {
+        "title": "Governance",
+        "links": [
+          { "name": "Strategic direction", "href": "/en#governance" },
+          { "name": "Committees", "href": "/en#governance" },
+          { "name": "Internal policies", "href": "/en#governance" },
+          { "name": "Audit", "href": "/en#governance" }
+        ]
+      },
+      "control": {
+        "title": "Control",
+        "links": [
+          { "name": "Institutional risk", "href": "/en#governance" },
+          { "name": "Compliance", "href": "/en#governance" },
+          { "name": "Executive review", "href": "/en#structure" },
+          { "name": "Documented evidence", "href": "/en#structure" }
+        ]
+      },
+      "relations": {
+        "title": "Relations",
+        "links": [
+          { "name": "Corporate contact", "href": "mailto:contacto@opendex.dev" },
+          { "name": "Institutional partners", "href": "mailto:contacto@opendex.dev" },
+          { "name": "Official communication", "href": "mailto:contacto@opendex.dev" }
+        ]
+      }
+    },
+    "bottomLinks": [
+      { "name": "Contact", "href": "mailto:contacto@opendex.dev" },
+      { "name": "Privacy", "href": "#" },
+      { "name": "Legal notice", "href": "#" },
+      { "name": "Corporate governance", "href": "/en#governance" }
+    ],
+    "language": "English (US)",
+    "privacyOptions": "Privacy options"
+  }
+}

@@ -1,0 +1,437 @@
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@font-face {
+  font-family: 'BentonBook';
+  src: url('/fonts/opendex/benton-book.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BentonMedium';
+  src: url('/fonts/opendex/benton-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TiemposHeadline-Bold';
+  src: url('/fonts/opendex/tiempos-headline-bold.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TiemposRegular';
+  src: url('/fonts/opendex/tiempos-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Satoshi */
+/* @font-face {
+  font-family: 'Satoshi';
+  src: url('/Fonts/Satoshi/Satoshi-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/Fonts/Satoshi/Satoshi-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/Fonts/Satoshi/Satoshi-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+} */
+
+/* Space Grotesk */
+/* @font-face {
+  font-family: 'SpaceGrotesk';
+  src: url('/Fonts/SpaceGrotesk/SpaceGrotesk-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SpaceGrotesk';
+  src: url('/Fonts/SpaceGrotesk/SpaceGrotesk-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SpaceGrotesk';
+  src: url('/Fonts/SpaceGrotesk/SpaceGrotesk-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+} */
+
+/* Ranade */
+/* @font-face {
+    font-family: 'Ranade';
+    src: url('/Fonts/Ranade/Ranade-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Ranade';
+    src: url('/Fonts/Ranade/Ranade-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Ranade';
+    src: url('/Fonts/Ranade/Ranade-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+} */
+
+/* RedHatDisplay */
+/* @font-face {
+    font-family: 'RedHatDisplay';
+    src: url('/Fonts/RedHatDisplay/RedHatDisplay-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'RedHatDisplay';
+    src: url('/Fonts/RedHatDisplay/RedHatDisplay-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'RedHatDisplay';
+    src: url('/Fonts/RedHatDisplay/RedHatDisplay-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+} */
+
+/* FluentuiSystem */
+/* @font-face {
+    font-family: 'FluentuiSystem';
+    src: url('/Fonts/FluentuiSystem/FluentuiSystem-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'FluentuiSystem';
+    src: url('/Fonts/FluentuiSystem/FluentuiSystem-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+} */
+
+
+@layer base {
+  :root {
+    --background: 180 7% 97%;
+    --foreground: 233 82% 15%;
+    --card: 180 7% 97%;
+    --card-foreground: 233 82% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 233 82% 15%;
+    --primary: 232 100% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 233 82% 15%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 233 82% 15%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 240 5.9% 10%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 232 100% 28%;
+    --radius: 8px;
+    --opendex-accent: #001391;
+    --opendex-background: #f7f8f8;
+    --opendex-text: #070e46;
+    --font-benton-book: 'BentonBook', sans-serif;
+    --font-benton-medium: 'BentonMedium', sans-serif;
+    --font-tiempos-headline: 'TiemposHeadline-Bold', 'TiemposRegular', serif;
+    --font-satoshi: 'Satoshi', sans-serif;
+    --font-space-grotesk: 'SpaceGrotesk', sans-serif;
+    --font-ranade: 'Ranade', sans-serif;
+    --font-red-hat-display: 'RedHatDisplay', sans-serif;
+    --font-fluentui-system: 'FluentuiSystem', sans-serif;
+    --header-menu-dark: 225 14% 12%;
+    --color-1: 0 100% 63%;
+    --color-2: 270 100% 63%;
+    --color-3: 210 100% 63%;
+    --color-4: 195 100% 63%;
+    --color-5: 90 100% 63%;
+  }
+ 
+  .dark {
+    --background: 225 14% 9%; /* Darker Blue Zodiac */
+    --foreground: 240 5.9% 98%;
+    --card: 225 14% 9%;
+    --card-foreground: 240 5.9% 98%;
+    --popover: 225 14% 9%;
+    --popover-foreground: 240 5.9% 98%;
+    --primary: 210 100% 60%; /* Lighter Blue for dark mode */
+    --primary-foreground: 240 5.9% 98%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 240 5.9% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 240 5.9% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 240 5.9% 10%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 210 100% 60%;
+    --header-menu-dark: 225 14% 12%;
+  }
+}
+ 
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: var(--font-benton-book);
+    scroll-behavior: smooth;
+  }
+
+  h1 {
+    font-family: var(--font-benton-book);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 38px;
+    letter-spacing: 0;
+  }
+
+  h2 {
+    font-family: var(--font-tiempos-headline);
+    font-size: 27px;
+    font-weight: 500;
+    line-height: 38px;
+    letter-spacing: -0.25px;
+  }
+
+  h3 {
+    font-family: var(--font-tiempos-headline);
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 28px;
+    letter-spacing: -0.25px;
+  }
+
+  h4 {
+    font-family: var(--font-tiempos-headline);
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: -0.25px;
+  }
+
+  p {
+    font-family: var(--font-benton-book);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0;
+  }
+
+  html {
+    scrollbar-width: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+
+
+
+@layer utilities {
+  .button-orb-fill {
+    overflow: hidden;
+    background-image: radial-gradient(circle, var(--button-orb-fill, #ffffff) 0 68%, transparent 69%);
+    background-repeat: no-repeat;
+    background-position: 50% calc(100% + 18px);
+    background-size: 0 0;
+    transition:
+      background-size 560ms cubic-bezier(0.22, 1, 0.36, 1),
+      color 220ms ease-out,
+      border-color 220ms ease-out,
+      background-color 220ms ease-out;
+  }
+
+  .button-orb-fill:hover,
+  .button-orb-fill:focus-visible {
+    background-size: max(220%, 14rem) max(620%, 14rem);
+  }
+
+  .bg-gradient-blue {
+    background-image: linear-gradient(to right, #0082ff, #0055cf);
+  }
+
+  .bg-gradient-purple {
+    background-image: linear-gradient(to right, #8a2be2, #4a00e0);
+  }
+
+  @keyframes scroll-left {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes scroll-right {
+    from {
+      transform: translateX(-50%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+
+  .animate-scroll-left {
+    animation: scroll-left 30s linear infinite;
+  }
+
+  .animate-scroll-right {
+    animation: scroll-right 30s linear infinite;
+  }
+  
+  .text-stroke {
+    -webkit-text-stroke: 1px;
+    -webkit-text-stroke-color: hsl(var(--foreground));
+    color: transparent;
+  }
+
+  .dark .text-stroke {
+    -webkit-text-stroke-color: hsl(var(--foreground));
+  }
+  
+  .text-blur {
+    filter: blur(4px);
+  }
+
+  @keyframes background-pan {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  .bg-animated-gradient {
+    background: linear-gradient(90deg, #8A2BE2, #006AFF, #8A2BE2);
+    background-size: 200% 200%;
+    animation: background-pan 10s ease infinite;
+  }
+
+  .opendex-panel-gradient {
+    background:
+      radial-gradient(circle at 18% 20%, rgb(255 255 255 / 0.94), transparent 28%),
+      linear-gradient(120deg, #f7f8f8 0%, #e8f1fb 28%, #b9d0ec 52%, #001391 78%, #070e46 100%);
+    background-size: 160% 160%;
+    animation: background-pan 16s ease-in-out infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .opendex-panel-gradient {
+      animation: none;
+      background-position: 50% 50%;
+    }
+  }
+
+  .dark .bg-header-menu-dark {
+      background-color: hsl(var(--header-menu-dark));
+  }
+}
+
+:root {
+  --color-blue-zodiac-50: #ecf9ff;
+  --color-blue-zodiac-100: #d3f1ff;
+  --color-blue-zodiac-200: #b1e7ff;
+  --color-blue-zodiac-300: #7cdcff;
+  --color-blue-zodiac-400: #3ec5ff;
+  --color-blue-zodiac-500: #12a3ff;
+  --color-blue-zodiac-600: #0082ff;
+  --color-blue-zodiac-700: #006aff;
+  --color-blue-zodiac-800: #0055cf;
+  --color-blue-zodiac-900: #074ba1;
+  --color-blue-zodiac-950: #072146;
+}
+
+
+/* ... existing styles ... */
+
+/* Protección contra selección */
+* {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Permitir selección solo en inputs y textareas */
+input, textarea, [contenteditable="true"] {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+
+/* Protección contra impresión */
+@media print {
+  * {
+    display: none !important;
+  }
+  
+  body::before {
+    content: "Impresión no permitida";
+    display: block !important;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 50px;
+  }
+}
+
+/* Protección contra zoom excesivo */
+body {
+  zoom: 1;
+  -moz-transform: scale(1);
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
